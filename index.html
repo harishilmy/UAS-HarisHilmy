@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGIS Banjir Rob Semarang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>WebGIS Banjir Rob</h1>
+    <p>Kota Semarang, Jawa Tengah</p>
+    <a href="#peta" class="btn">Lihat Peta</a>
+  </div>
+</header>
+
+<nav class="navbar">
+  <a href="#tentang">Tentang</a>
+  <a href="#peta">Peta</a>
+  <a href="#metode">Metodologi</a>
+</nav>
+
+<section id="tentang" class="section">
+  <h2>Tentang Penelitian</h2>
+  <p>Pemetaan risiko banjir rob menggunakan SIG berbasis QGIS dan Leaflet.</p>
+</section>
+
+<section id="peta" class="section bg-light">
+  <h2>Peta Interaktif</h2>
+  <div id="map"></div>
+</section>
+
+<section id="metode" class="section">
+  <h2>Metodologi</h2>
+  <div class="cards">
+    <div class="card">Data DEM</div>
+    <div class="card">Buffer Garis Pantai</div>
+    <div class="card">Overlay Spasial</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 WebGIS Banjir Rob Semarang</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>
